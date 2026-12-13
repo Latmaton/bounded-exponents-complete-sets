@@ -6,7 +6,7 @@ This repository contains the manuscript [**Bounded Exponents in Complete Sets Ge
 
 The paper studies completeness of sets of the form
 [
-igl\{s_1^{x_1}\cdots s_k^{x_k}:x_1\in A, 0\le x_i\le K (2\le i\le k)\bigr\},
+\bigl\{s_1^{x_1}\cdots s_k^{x_k}:x_1\in A, 0\le x_i\le K (2\le i\le k)\bigr\},
 ]
 where (A) is an infinite set of nonnegative integers.
 
